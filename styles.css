@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+    color: antiquewhite;
+}
+.container{
+    max-width: 1000px;
+};
+
+.search {
+    background-color: rgba(80, 11, 11, 0.85);
+    backdrop-filter: blur(4px);
+}
